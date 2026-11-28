@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# LOGICGATE STUDIO
+### Digital Electronics Mini Project
 
-# Run and deploy your AI Studio app
+Student Name: Shreya shukla
+Roll no.:202610101050030
+Project:LogicGate Studio – Interactive Logic Gates Simulat
+Project Type: Individual Software Project  
+Technologies: HTML, CSS and JavaScript
 
-This contains everything you need to run your app locally.
+## ABOUT
+LogicGate Studio is a browser-based logic gates simulator designed to demonstrate the working of fundamental digital logic gates. Users can change binary inputs and observe the corresponding output, gate diagram, and truth table interactively.
 
-View your app in AI Studio: https://ai.studio/apps/b91af96f-6b25-46f3-aa6a-bb320be63121
+## FEATURES
+- Interactive interface for digital logic simulation
+- Binary input switches (0 and 1)
+- AND, OR, NOT, NAND, NOR, XOR and XNOR gate selection
+- Real-time output calculation
+- Logic gate symbol visualization
+- Interactive truth tables with active row highlighting
+- Reset functionality
+- Responsive layout for desktop and mobile
 
-## Run Locally
+## HOW TO RUN
+1. Download or extract the project folder.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` using Live Server.
+4. Alternatively, open `index.html` directly in your browser.
 
-**Prerequisites:**  Node.js
+## FILES
+`index.html` – Web page structure  
+`styles.css` – Interface design and styling  
+`script.js` – Gate logic, input handling and output calculation
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## NOTE
+This is a front-end educational simulator developed to understand digital logic gates and Boolean operations. It runs entirely in the browser and does not require a database, backend server, or additional installation.
