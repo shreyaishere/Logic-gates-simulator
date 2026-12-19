@@ -2,7 +2,6 @@
 ### Digital Electronics Mini Project
 
 Student Name: Shreya shukla
-Roll no.:202610101050030
 Project:LogicGate Studio – Interactive Logic Gates Simulat
 Project Type: Individual Software Project  
 Technologies: HTML, CSS and JavaScript
