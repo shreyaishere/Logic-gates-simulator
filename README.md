@@ -1,5 +1,7 @@
 # LOGICGATE STUDIO
 ### Digital Electronics Mini Project
+WEBSITE lINK: https://logic-gates-simulator-alpha.vercel.app/
+
 
 Student Name: Shreya shukla
 Project:LogicGate Studio – Interactive Logic Gates Simulat
